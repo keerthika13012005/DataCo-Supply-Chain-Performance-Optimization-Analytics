@@ -1,6 +1,3 @@
-Here is the complete, cohesive, and ready-to-copy `README.md` content including the formatted table, major insights, security details, and project file structure.
-
-```markdown
 <div align="center">
 
 # 📦 DataCo Supply Chain Performance & Optimization Analytics
@@ -30,12 +27,12 @@ Here is the complete, cohesive, and ready-to-copy `README.md` content including 
 
 ## 🔍 Project Overview
 
-Unlike standard customer-facing retail analyses, **DataCo Supply Chain Analytics** dives deep into backend operational mechanics, lead-time variances, and supply chain bottlenecks[cite: 1]. Utilizing a dataset of 180,519 order transactions spanning 5 fulfillment markets and 44 cleaned operational metrics, this project addresses delivery reliability, shipping tier optimization, and inventory reorder signals[cite: 1].
+Unlike standard customer-facing retail analyses, **DataCo Supply Chain Analytics** dives deep into backend operational mechanics, lead-time variances, and supply chain bottlenecks. Utilizing a dataset of 180,519 order transactions spanning 5 fulfillment markets and 44 cleaned operational metrics, this project addresses delivery reliability, shipping tier optimization, and inventory reorder signals.
 
 ### 💡 Highlights:
-* **Dataset**: [DataCo Smart Supply Chain Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) (Kaggle)[cite: 1]
-* **Volume**: 180,519 total transactions across global fulfillment routes[cite: 1]
-* **Focus Areas**: Scheduled vs. Actual Shipping Days, Delay Days, Shipping Tier Late Risks, PII Data Masking[cite: 1]
+* **Dataset**: [DataCo Smart Supply Chain Dataset](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) (Kaggle)
+* **Volume**: 180,519 total transactions across global fulfillment routes
+* **Focus Areas**: Scheduled vs. Actual Shipping Days, Delay Days, Shipping Tier Late Risks, PII Data Masking
 
 ---
 
@@ -43,10 +40,10 @@ Unlike standard customer-facing retail analyses, **DataCo Supply Chain Analytics
 
 Logistics providers frequently suffer from inaccurate delivery promises, resulting in customer dissatisfaction and high operational churn. The primary objectives of this analytical pipeline are:
 
-1. **Evaluate Fulfillment Variance**: Measure disparities between promised delivery dates (`Days for shipping (real)`) and baseline expectations (`Days for shipment (scheduled)`)[cite: 1].
-2. **Identify High-Risk Shipping Modes**: Isolate shipping classes with disproportionate late-delivery flags (`Late_delivery_risk`)[cite: 1].
-3. **Automate Governance & PII Protection**: Implement automatic data pipeline transformation to scrub personal identifiable information prior to analytics processing[cite: 1].
-4. **Deliver Unified Analytics**: Provide an interactive interface backed by a unified SQL query layer for real-time stakeholder decision-making[cite: 1].
+1. **Evaluate Fulfillment Variance**: Measure disparities between promised delivery dates (`Days for shipping (real)`) and baseline expectations (`Days for shipment (scheduled)`).
+2. **Identify High-Risk Shipping Modes**: Isolate shipping classes with disproportionate late-delivery flags (`Late_delivery_risk`).
+3. **Automate Governance & PII Protection**: Implement automatic data pipeline transformation to scrub personal identifiable information prior to analytics processing.
+4. **Deliver Unified Analytics**: Provide an interactive interface backed by a unified SQL query layer for real-time stakeholder decision-making.
 
 ---
 
@@ -58,8 +55,6 @@ Logistics providers frequently suffer from inaccurate delivery promises, resulti
                                       ┌────────────────────────────────────┴────────────────────────────────────┐
                                       ▼                                                                         ▼
                          [ queries.sql / Notebook ]                                                [ Streamlit App (app.py) ]
-
-```
 
 * **Data Engine**: **DuckDB** – Fast, in-memory analytical SQL processing engine tailored for OLAP queries.
 
@@ -126,79 +121,3 @@ To comply with enterprise data governance standards, the ingestion script (`db.p
 
 ```
 
----
-
-## 🚀 Quickstart & Setup Guide
-
-### 1. Clone the Repository
-
-```bash
-git clone [https://github.com/](https://github.com/)<your-username>/dataco-supply-chain-analytics.git
-cd dataco-supply-chain-analytics
-
-```
-
-### 2. Set Up Virtual Environment
-
-```bash
-# macOS/Linux
-python3 -m venv venv
-source venv/bin/activate
-
-# Windows
-python -m venv venv
-venv\Scripts\activate
-
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-
-```
-
-### 4. Download Dataset & Ingest Data
-
-```bash
-python download_data.py
-python db.py
-
-```
-
-### 5. Launch Application or Notebook
-
-* **Run Streamlit Dashboard**:
-```bash
-streamlit run app.py
-
-```
-
-
-* **Run Exploratory Notebook**:
-```bash
-jupyter notebook analysis.ipynb
-
-```
-
-
-
----
-
-## 📊 Dashboard & Workflow Overview
-
-The included **Streamlit application (`app.py`)** provides operational visibility for supply chain management teams:
-
-1. **Fulfillment Overview**: Top-level KPI metrics tracking total volume, overall late delivery rate, and mode distribution.
-
-
-2. **Shipping Tier Performance**: Comparative drill-down charts identifying lead-time variance across shipping tiers.
-
-
-3. **Risk Drill-down**: Interactive filtering by region, market, and fulfillment status to identify localized supply chain bottlenecks.
-
-
-
----
-
-*Developed for Supply Chain & Logistics Analytics Optimization*
